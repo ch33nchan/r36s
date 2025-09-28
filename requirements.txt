@@ -1,0 +1,9 @@
+numpy
+gym
+matplotlib
+pygame
+Pillow
+scipy
+pandas
+tqdm
+cloudpickle
